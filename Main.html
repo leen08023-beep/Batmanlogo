@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batman Logo</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+
+    <style>
+    html{
+        height: 100%;
+    }
+    body {
+      margin: 0;
+      height: 100%;
+      padding: 0;
+      background-image: linear-gradient(60deg, #303030, #000000);
+    }
+
+    .container{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .board{
+        height: 150px;
+        width: 250px;
+        position: relative;
+        overflow: visible;
+    }
+
+    .circle{
+        position: absolute;
+        width: 230px;
+        height: 130px;
+        border-radius: 50%;
+        border: transparent;
+        background: #f9f7f7f2;
+        top: 3px;
+        left: 4px;
+        overflow: hidden;
+        }
+
+    .bat-logo {
+      width: 213px;
+      height: 112px;
+      background: #000000;
+      border-radius: 50%;
+      position: absolute;
+      top: 9px;
+      left: 9px;
+    }
+
+    .s1 {
+        background: #f5f4f1;
+        position: absolute;
+        height: 50px;
+        width: 33px;
+        border-radius: 50%;
+        top: 67px;
+        left: 44px;
+        transform: rotate(-41deg);
+      
+    }
+
+    .s2 {
+        background: #f5f4f1;
+        position: absolute;
+        height: 50px;
+        width: 40px;
+        border-radius: 50%;
+        top: 73px;
+        left: 68px;
+        transform: rotate(-15deg);
+      
+    }
+
+    .s3 {
+        background: #f5f4f1;
+        position: absolute;
+        height: 50px;
+        width: 33px;
+        border-radius: 50%;
+        top: 67px;
+        right: 44px;
+        transform: rotate(41deg);
+      
+    }
+
+    .s4 {
+        background: #f5f4f1;
+        position: absolute;
+        height: 50px;
+        width: 40px;
+        border-radius: 50%;
+        top: 73px;
+        right: 68px;
+        transform: rotate(15deg);
+      
+    }
+
+    .s5 {
+        background: #f5f4f1;
+        position: absolute;
+        height: 40px;
+        width: 37px;
+        border-radius: 50%;
+        top: 0px;
+        left: 57px;
+        transform: rotate(15deg);
+      
+    }
+
+    .s6 {
+        background: #f5f4f1;
+        position: absolute;
+        height: 40px;
+        width: 37px;
+        border-radius: 50%;
+        top: 0px;
+        right: 57px;
+        transform: rotate(15deg);
+      
+    }
+    .sq1{
+        background: #f5f4f1;
+        position: absolute;
+        height: 20px;
+        width: 20px;
+        top: 0px;
+        left: 74px;
+    }
+
+    .sq2{
+        background: #f5f4f1;
+        position: absolute;
+        height: 20px;
+        width: 20px;
+        top: 0px;
+        right: 74px;
+    }
+
+    .trap{
+        border-bottom: 12px solid #f5f4f1;
+        border-left: 6px solid transparent;
+        border-right: 6px solid transparent;
+        position: absolute;
+        height: 0;
+        width: 11px;
+        top: 0px;
+        left: 95px;
+        transform: rotate(180deg);
+    }
+
+    .signature{
+        position: absolute;
+        color: rgba(255,255,255,0.92);
+        font-family: 'Playfair Display', serif;
+        font-size: 35px;
+        font-weight: 400;
+        left: 50%;
+        transform: translateX(-50%);
+        top: calc(100% + 12px);
+        white-space: nowrap;
+        opacity: 0.92;
+    }
+  </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="board">
+        <div class="circle"></div>
+        <div class="bat-logo">
+            <div class="s1"></div>
+            <div class="s2"></div>
+            <div class="s3"></div>
+            <div class="s4"></div>
+            <div class="s5"></div>
+            <div class="s6"></div>
+            <div class="sq1"></div>
+            <div class="sq2"></div>
+            <div class="trap"></div>
+                </div>
+            <div class="signature">Ryweeld</div>
+        </div>
+    </div>
+
+
+</body>
+</html>
